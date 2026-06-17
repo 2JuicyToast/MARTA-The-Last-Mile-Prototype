@@ -21,12 +21,13 @@ def trainProcedure(trainArrival, arrivalTime): # synchronized scheduling
         
         trainProcedure("y", 0) # pick up commuter by setting arrival to yes
     
-    elif trainArrival != "no" or trainArrival != "No" or trainArrival != "n": # incorrect input
-        print("Incorrect Formatting. Please use Yes and No, or y and n then try again.")
-
-    else: # no train, not close
+    elif (trainArrival == "no" or trainArrival == "No" or trainArrival == "n") and arrivalTime > 10: # no train, not close
         print("Block Missed! Moving to next station.")
         routeProcedure()
+
+    else: # incorrect format
+        print("Incorrect Formatting. Please use Yes and No, or y and n, then try again.")
+        
 
 
 def routeProcedure():
