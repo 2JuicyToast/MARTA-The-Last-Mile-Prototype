@@ -13,7 +13,8 @@ import random
 def trainProcedure(trainArrival, arrivalTime): # synchronized scheduling
     if trainArrival == "yes" or trainArrival == "Yes" or trainArrival == "y": # train arrived
         print("Picking up commuter!")
-        #routeProcedure()
+        routeProcedure()
+        
     elif arrivalTime <= 10: # wait till train arrives
         for i in range(arrivalTime):
             print("Waiting for commuter...")
@@ -25,7 +26,7 @@ def trainProcedure(trainArrival, arrivalTime): # synchronized scheduling
 
     else: # no train, not close
         print("Block Missed! Moving to next station.")
-        #routeProcedure()
+        routeProcedure()
 
 
 def routeProcedure():
